@@ -1,48 +1,55 @@
-# developmentproject
-Using artificial intelligence to detect breast cancer in women - Development Project
+# Using Artificial Intelligence to detect Breast Cancer in Women - Development Project
 
-
-pip install kaggle
-pip install tensorflow
-pip install keras
-pip install keras-tuner
-pip install tensorflow pandas matplotlib seaborn scikit-learn
-pip install opencv-python
-pip install fastapi uvicorn python-multipart
-pip install sqlalchemy psycopg2-binary
-pip install python-jose passlib[bcrypt]
-pip install boto3 redis
-pip install pillow numpy torch
-pip install celery redis
-npm install axios
-npm install express cors
-pip install fastapi uvicorn pillow tensorflow
-pip install tensorflow-hub
+AI project - won 1st place in the Development Project Poster Competition at the Student Showcase at Sheffield Hallam University. 
 
 To run API which connects AI model to the Front-end:
-uvicorn api:app --reload
+
+**uvicorn api:app --reload**
+
 Uvicorn running on http://127.0.0.1:8000
 
-For CNNs and Pre-trained models use python 3.13.2
-For ViT use python 3.10.0
+For CNNs and Pre-trained models use Python 3.13.2
+
+For ViT use Python 3.10.0
 
 To run Back-end:
-cd backend
-npx node server.js
+**cd backend**
+**npx node server.js**
 
 To run Front-end:
-cd frontend
-npm start
+**cd frontend**
+**npm start**
 
 For automated tests: 
-pip install selenium
+**pip install selenium**
 
 To start a test:
-node (filename)
-e.g. node script1.js
+**node (filename)
+e.g. node script1.js**
 
+Dataset which has been used for AI model training: https://www.kaggle.com/datasets/vuppalaadithyasairam/ultrasound-breast-images-for-breast-cancer/data
 
-https://www.kaggle.com/datasets/vuppalaadithyasairam/ultrasound-breast-images-for-breast-cancer/data
+Dataset which has been used for validation of AI models: https://www.kaggle.com/datasets/aryashah2k/breast-ultrasound-images-dataset
 
+[![image-2026-07-13-203550202.png](https://i.postimg.cc/R0rDZ9GB/image-2026-07-13-203550202.png)](https://postimg.cc/5X33shZ7)
 
+# Installation Commands
 
+### Python
+
+- `pip install kaggle`
+- `pip install tensorflow keras keras-tuner tensorflow-hub`
+- `pip install pandas matplotlib seaborn scikit-learn`
+- `pip install opencv-python`
+- `pip install fastapi uvicorn python-multipart`
+- `pip install sqlalchemy psycopg2-binary`
+- `pip install python-jose passlib[bcrypt]`
+- `pip install boto3 redis celery`
+- `pip install pillow numpy torch`
+
+### Node.js
+
+- `npm install axios`
+- `npm install express cors`
+
+For more requirements, please see requirements.txt
