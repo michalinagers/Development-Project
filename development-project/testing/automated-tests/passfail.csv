@@ -1,0 +1,16 @@
+
+Script5_stepID1-4,Fail,,TimeoutError: Waiting for element to be located By(css selector, a[href="/login"])
+Wait timed out after 10174ms
+Script5_stepID1-4,Fail,,TimeoutError: Waiting for element to be located By(link text, Login)
+Wait timed out after 10000ms
+Script5_stepID1-4,Fail,,ReferenceError: readline is not defined
+Script5_stepID1-4,Fail,,TimeoutError: Waiting for element to be located By(css selector, *[name="email"])
+Wait timed out after 10173ms
+Script5_stepID1-4,Fail,,TimeoutError: Waiting for element to be located By(css selector, *[name="OTP"])
+Wait timed out after 10160ms
+Script5_stepID1-4,Fail,,TimeoutError: Waiting for element to be located By(css selector, *[id="OTP"])
+Wait timed out after 10168ms
+Script5_stepID1-4,Fail,,TimeoutError: Waiting for element to be located By(css selector, *[id="OTP"])
+Wait timed out after 10154ms
+
+script1,Pass,Sat Dec 13 2025 14:56:25 GMT+0000 (Greenwich Mean Time),Consumer

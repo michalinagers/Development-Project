@@ -1,0 +1,12 @@
+Classification Report:
+              precision    recall  f1-score   support
+
+      benign       0.94      0.93      0.94       407
+   malignant       0.93      0.95      0.94       404
+
+    accuracy                           0.94       811
+   macro avg       0.94      0.94      0.94       811
+weighted avg       0.94      0.94      0.94       811
+
+Test Accuracy: 0.9371
+loss: 0.1798 - accuracy: 0.9371

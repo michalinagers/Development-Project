@@ -1,0 +1,221 @@
+.App {
+  text-align: center;
+}
+
+body {
+  background-color: #f0f2f5;
+
+}
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.login-container {
+  display: flex;
+  flex-direction: column; 
+  justify-content: center;
+  align-items: center;
+  height: 70%;
+  background-color: #f0f2f5;
+}
+
+.login-container h1 {
+  margin-bottom: 30px;
+  color: #333;
+  text-align: center;
+
+}
+
+.login-form {
+  background-color: #fff;
+  padding: 40px;
+  border-radius: 16px; 
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  width: 100%;
+  max-width: 400px;
+  box-sizing: border-box;
+}
+
+.login-form label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: #333;
+}
+
+.login-form input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+
+.login-form button {
+  width: 100%;
+  padding: 12px;
+  background-color: #afb6e0;
+  color: #000000;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.login-title {
+  color: #333;
+  font-size: 28px;
+  font-weight: bold;
+  margin-top: 10%;
+  text-align: center;
+  margin-left: 10px;
+}
+
+.login-form button:hover {
+  background-color: #000000;
+  color: #fff;
+}
+
+
+.navbar-left .logo-img {
+  height: 150px; 
+  width: auto;
+}
+
+h1 {
+  color: black;
+  font-size: 50px;
+  font-weight: bold;
+  text-align: center;
+  margin-top: 60px;
+}
+
+.main-page-container {
+  display: flex;           
+  align-items: center;    
+  padding: 00px;
+  gap: 25px;               
+}
+
+.mainpage-image {
+  margin-top: 20px;
+  width: 300px;            
+  height: auto;
+}
+
+.mainpage-desc {
+  margin-top: 20px;
+  max-width: 600px; 
+  margin-right:60px; 
+  text-align: justify;     
+  font-size: 20px;
+  color: #333;
+  line-height: 1.6;
+}
+
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #afb6e0;
+  color: #fff;
+  padding: 1rem;
+  height: 100px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.6);
+  position: relative;
+  z-index: 10;
+  width: 100%;
+}
+
+  
+  .navbar-left .logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #000000;
+    text-decoration: none;
+  }
+  
+  .navbar-center .nav-links {
+    list-style-type: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .navbar-center .nav-links li {
+    margin-right: 1rem;
+  }
+  
+  .navbar-center .nav-links a {
+    color: #fff;
+    text-decoration: none;
+  }
+  
+  .navbar-right {
+    display: flex;
+    align-items: center;
+  }
+  
+
+  .navbar-right .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px; 
+    margin: 0;
+    padding: 0;
+  }
+  
+  .navbar-right .nav-links li a {
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    font-weight: bold;
+    transition: color 0.2s;
+    margin-right: 50px;
+  }
+  
+  .navbar-right .nav-links li a:hover {
+    color: rgb(59, 59, 59); 
+  }
+
+  .main-image {
+    height: 500px;
+    width:auto;
+    margin-top: 40px;
+    margin-left: 50px;
+
+  }
