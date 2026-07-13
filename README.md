@@ -2,6 +2,10 @@
 
 AI project - won 1st place in the Development Project Poster Competition at the Student Showcase at Sheffield Hallam University. 
 
+Project focused on developing and evaluating AI models for breast cancer detection and exploring how AI could support professionals in medical settings. To address interpretability challenges often found in AI systems, I implemented the explainable AI technique Grad-CAM, which provided visual explanations for the model’s predictions.
+
+In addition to this, I also developed an application with integrated AI models to demonstrate their potential use in medical settings.
+
 To run API which connects AI model to the Front-end:
 
 **uvicorn api:app --reload**
